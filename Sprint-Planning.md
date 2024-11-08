@@ -1,3 +1,6 @@
+# Overview
+Sprint Planning and Reviews: Maintain a record of what user stories are planned for each weekly sprint at its start, including who is to work on them.
+
 ## Iteration 1 (Oct 19-25):
 - Generate and Edit facility profiles (Aaron)[#66](https://github.com/CMPUT301F24nachos/nachos-business/issues/66)
 
@@ -7,4 +10,5 @@
 [#117](https://github.com/CMPUT301F24nachos/nachos-business/issues/117)
 
 
-## Iteration 3 (
+## Iteration 3 (Nov 2-Nov 8)
+
