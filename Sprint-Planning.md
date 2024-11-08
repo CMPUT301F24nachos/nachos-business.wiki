@@ -11,4 +11,13 @@ Sprint Planning and Reviews: Maintain a record of what user stories are planned 
 
 
 ## Iteration 3 (Nov 2-Nov 8)
+- https://github.com/CMPUT301F24nachos/nachos-business/issues/18)
+- https://github.com/CMPUT301F24nachos/nachos-business/issues/13)
+- https://github.com/CMPUT301F24nachos/nachos-business/issues/63)
+- https://github.com/CMPUT301F24nachos/nachos-business/issues/14)
+- https://github.com/CMPUT301F24nachos/nachos-business/issues/81)
+- https://github.com/CMPUT301F24nachos/nachos-business/issues/67)
+- https://github.com/CMPUT301F24nachos/nachos-business/issues/2)
+- https://github.com/CMPUT301F24nachos/nachos-business/issues/1)
+- https://github.com/CMPUT301F24nachos/nachos-business/issues/68)
 
