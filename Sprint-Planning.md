@@ -74,9 +74,9 @@ Issues: Getting geolocation took some time as it was an asynchronous call and to
 
 Goal: Give Admin the ability to remove profile images, profiles, events, facilities, QR Codes
 
-Completed: Finished up all profile removal tasks this included opening the profile in a new view. Able to open event in a new view.
+Completed: Finished up all profile removal tasks this included opening the profile in a new view. Able to open event in a new view. Finished up all halfway point event admin features, remove event, facility, qr. 
 
-Goal 1/2 met. 
+Goal  met. 
 
 Related Items [#36](https://github.com/CMPUT301F24nachos/nachos-business/issues/36) , [#45](https://github.com/CMPUT301F24nachos/nachos-business/issues/45), [#55](https://github.com/CMPUT301F24nachos/nachos-business/issues/55), [#58](https://github.com/CMPUT301F24nachos/nachos-business/issues/58), [#61](https://github.com/CMPUT301F24nachos/nachos-business/issues/61),[#62](https://github.com/CMPUT301F24nachos/nachos-business/issues/62),[#39](https://github.com/CMPUT301F24nachos/nachos-business/issues/39),[#37](https://github.com/CMPUT301F24nachos/nachos-business/issues/37). 
 
