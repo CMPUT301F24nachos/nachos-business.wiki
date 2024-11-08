@@ -22,6 +22,13 @@ Goal: Worked on registration setup and profile creation with Tim. Especially wor
 
 Goals not met; the functionality worked but the profile images were not yet being uploaded to a cloud-hosted file storage. Managed to successfully set up identification of user devices.
 
+****Ryan****
+
+Goal: Work on Create Event.
+
+Goals partially met.
+
+Related Issues: [#50](https://github.com/CMPUT301F24nachos/nachos-business/issues/50) [#17](https://github.com/CMPUT301F24nachos/nachos-business/issues/17) [#20](https://github.com/CMPUT301F24nachos/nachos-business/issues/20) [#26](https://github.com/CMPUT301F24nachos/nachos-business/issues/26) [#83](https://github.com/CMPUT301F24nachos/nachos-business/issues/83)
 
 ## Iteration 2 (Oct 26-Nov 1):
 ****Aaron****
@@ -50,6 +57,14 @@ Goals not met; image upload successfully done, profile successfully shown, geolo
 
 Related Issues:
 [#73](https://github.com/CMPUT301F24nachos/nachos-business/issues/73) [#30](https://github.com/CMPUT301F24nachos/nachos-business/issues/30) [#7](https://github.com/CMPUT301F24nachos/nachos-business/issues/7) [#6](https://github.com/CMPUT301F24nachos/nachos-business/issues/6) [#72](https://github.com/CMPUT301F24nachos/nachos-business/issues/72) [#5](https://github.com/orgs/CMPUT301F24nachos/projects/4/views/1?filterQuery=milestone%3A%22Halfway+Point%22&pane=issue&itemId=82330575&issue=CMPUT301F24nachos%7Cnachos-business%7C5) [#71](https://github.com/CMPUT301F24nachos/nachos-business/issues/71) [#4](https://github.com/CMPUT301F24nachos/nachos-business/issues/4) [#69](https://github.com/CMPUT301F24nachos/nachos-business/issues/69) [#70](https://github.com/CMPUT301F24nachos/nachos-business/issues/70)
+
+****Ryan****
+
+Goal: Finish Create Event.
+
+Goals met.
+
+Related Issues: [#64](https://github.com/CMPUT301F24nachos/nachos-business/issues/64) [#26](https://github.com/CMPUT301F24nachos/nachos-business/issues/26) [#20](https://github.com/CMPUT301F24nachos/nachos-business/issues/20) [#83](https://github.com/CMPUT301F24nachos/nachos-business/issues/83)
 
 ## Iteration 3 (Nov 2-Nov 8)
 
@@ -101,5 +116,13 @@ Goal: Finish profile image removal, setup deterministic profile image creation, 
 Goals met except for event image upload and edit.
 
 Related Issues [#73](https://github.com/CMPUT301F24nachos/nachos-business/issues/73) [#7](https://github.com/CMPUT301F24nachos/nachos-business/issues/7) [#70](https://github.com/CMPUT301F24nachos/nachos-business/issues/70) [#69](https://github.com/CMPUT301F24nachos/nachos-business/issues/69) [#4](https://github.com/CMPUT301F24nachos/nachos-business/issues/4) [#21](https://github.com/CMPUT301F24nachos/nachos-business/issues/21) [#24](https://github.com/CMPUT301F24nachos/nachos-business/issues/24) [#22](https://github.com/CMPUT301F24nachos/nachos-business/issues/22)
+
+****Ryan****
+
+Goal: Worked on Uploading and editing event, and UML.
+
+Goals met.
+
+Related [#85](https://github.com/CMPUT301F24nachos/nachos-business/issues/85)
 
 ## Iteration 4 (Nov 9 - 15)
