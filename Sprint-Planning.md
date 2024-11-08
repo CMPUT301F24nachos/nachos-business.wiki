@@ -34,7 +34,7 @@ Related Issues: [#50](https://github.com/CMPUT301F24nachos/nachos-business/issue
 
 Goal: Created User class and setup firebase db. Connect user registration front end and back end. Setup device identification
 
-Related issues: [#65], [#3], [#69]
+Related issues: [#65](https://github.com/CMPUT301F24nachos/nachos-business/issues/65), [#3](https://github.com/CMPUT301F24nachos/nachos-business/issues/3), [#69](https://github.com/CMPUT301F24nachos/nachos-business/issues/69)
 
 
 ## Iteration 2 (Oct 26-Nov 1):
