@@ -4,10 +4,20 @@ Sprint Planning and Reviews: Maintain a record of what user stories are planned 
 ## Iteration 1 (Oct 19-25):
 - Generate and Edit facility profiles (Aaron)[#66](https://github.com/CMPUT301F24nachos/nachos-business/issues/66)
 
+Ruchali: 
+Goal: Complete Browsing Ability for Admins (No Images Yet)
+Completed: Started Work on Admin Navigability including the Browse Profile and Browse Events Features, this included navigating between the screens with dialog boxes. 
+Goal not met. 
+
 
 ## Iteration 2 (Oct 26-Nov 1):
 - Create and Manage Facility Profile (Aaron)
 [#117](https://github.com/CMPUT301F24nachos/nachos-business/issues/117)
+- Ruchali: 
+Goal: Complete Browsing Ability for Admins (With Profile Images)
+Completed: Finished up Admins ability to browse all events and all profiles, as well as profile images. 
+Goal met. 
+Related Items [#44](https://github.com/CMPUT301F24nachos/nachos-business/issues/44) , [#43](https://github.com/CMPUT301F24nachos/nachos-business/issues/43), [#40](https://github.com/CMPUT301F24nachos/nachos-business/issues/40), [#60](https://github.com/CMPUT301F24nachos/nachos-business/issues/60)
 
 
 ## Iteration 3 (Nov 2-Nov 8)
@@ -35,5 +45,11 @@ Sprint Planning and Reviews: Maintain a record of what user stories are planned 
 [#80](https://github.com/CMPUT301F24nachos/nachos-business/issues/80)
 - US 01.08.01 E - Geolocation Warning (Aaron)
 [#116](https://github.com/CMPUT301F24nachos/nachos-business/issues/116)
+
+- Ruchali: 
+Goal: Give Admin the ability to remove profile images, profiles, events, facilities, QR Codes
+Completed: Finished up all profile removal tasks this included opening the profile in a new view. Able to open event in a new view.
+Goal 1/2 met. 
+Related Items [#36](https://github.com/CMPUT301F24nachos/nachos-business/issues/36) , [#45](https://github.com/CMPUT301F24nachos/nachos-business/issues/45), [#55](https://github.com/CMPUT301F24nachos/nachos-business/issues/55), [#58](https://github.com/CMPUT301F24nachos/nachos-business/issues/58), [#61](https://github.com/CMPUT301F24nachos/nachos-business/issues/61),[#62](https://github.com/CMPUT301F24nachos/nachos-business/issues/62),[#39](https://github.com/CMPUT301F24nachos/nachos-business/issues/39),[#37](https://github.com/CMPUT301F24nachos/nachos-business/issues/37). 
 
 ## Iteration 4 (Nov 9 - 15)
