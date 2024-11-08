@@ -34,7 +34,7 @@ Related Issues: [#50](https://github.com/CMPUT301F24nachos/nachos-business/issue
 
 Goal: Created User class and setup firebase db. Connect user registration front end and back end. Setup device identification
 
-Related issues: [#65](https://github.com/CMPUT301F24nachos/nachos-business/issues/65), [#3](https://github.com/CMPUT301F24nachos/nachos-business/issues/3), [#69](https://github.com/CMPUT301F24nachos/nachos-business/issues/69)
+Related issues: [#65](https://github.com/CMPUT301F24nachos/nachos-business/issues/65) [#3](https://github.com/CMPUT301F24nachos/nachos-business/issues/3) [#69](https://github.com/CMPUT301F24nachos/nachos-business/issues/69)
 
 
 ## Iteration 2 (Oct 26-Nov 1):
@@ -80,7 +80,7 @@ Goal: Create event class and db manager class, implement waitlist backend
 Issues: Took some time to figure out how to setup events and what way we wanted to store them in the db
 
 
-Related issues: [#17], [#53], 
+Related issues: [#17](https://github.com/CMPUT301F24nachos/nachos-business/issues/17) [#53](https://github.com/CMPUT301F24nachos/nachos-business/issues/53) 
 
 ## Iteration 3 (Nov 2-Nov 8)
 
@@ -150,6 +150,6 @@ Issues: This took some time as it depended on many other parts of the code, so f
 
 
 
-Related issues: [#67], [#2], [#68], [#26], [#84], [#20], [#31], [#52], [#53]
+Related issues: [#67](https://github.com/CMPUT301F24nachos/nachos-business/issues/67) [#2](https://github.com/CMPUT301F24nachos/nachos-business/issues/2) [#68](https://github.com/CMPUT301F24nachos/nachos-business/issues/68) [#26](https://github.com/CMPUT301F24nachos/nachos-business/issues/26) [#84](https://github.com/CMPUT301F24nachos/nachos-business/issues/84) [#20](https://github.com/CMPUT301F24nachos/nachos-business/issues/20) [#31](https://github.com/CMPUT301F24nachos/nachos-business/issues/31) [#52](https://github.com/CMPUT301F24nachos/nachos-business/issues/52) [#53](https://github.com/CMPUT301F24nachos/nachos-business/issues/53)
 
 ## Iteration 4 (Nov 9 - 15)
