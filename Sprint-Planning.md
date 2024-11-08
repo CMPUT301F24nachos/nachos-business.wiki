@@ -36,6 +36,13 @@ Goal: Created User class and setup firebase db. Connect user registration front 
 
 Related issues: [#65](https://github.com/CMPUT301F24nachos/nachos-business/issues/65) [#3](https://github.com/CMPUT301F24nachos/nachos-business/issues/3) [#69](https://github.com/CMPUT301F24nachos/nachos-business/issues/69)
 
+****Raphael****
+
+Goal: Worked on update profile front end in order for backend to be implemented properly. 
+
+Goal met.
+Related issues: [#4](https://github.com/CMPUT301F24nachos/nachos-business/issues/4)
+[#80
 
 ## Iteration 2 (Oct 26-Nov 1):
 ****Aaron****
@@ -81,6 +88,19 @@ Issues: Took some time to figure out how to setup events and what way we wanted 
 
 
 Related issues: [#17](https://github.com/CMPUT301F24nachos/nachos-business/issues/17) [#53](https://github.com/CMPUT301F24nachos/nachos-business/issues/53) 
+
+****Raphael**** Work on the notification features and try to implement a working notification fragment and worked on trying to implement a pop-up notification. Also worked on trying to implement a working send notification fragment.
+
+Goal half met. Was able to make a working notification fragment but could not connect it to the other code and could not finish making a pop-up notification.
+
+Related issues:
+[#75](https://github.com/CMPUT301F24nachos/nachos-business/issues/75)
+[#121](https://github.com/CMPUT301F24nachos/nachos-business/issues/121)
+[#74](https://github.com/CMPUT301F24nachos/nachos-business/issues/74)
+[#48](https://github.com/CMPUT301F24nachos/nachos-business/issues/48)
+[#34](https://github.com/CMPUT301F24nachos/nachos-business/issues/34)
+[#25](https://github.com/CMPUT301F24nachos/nachos-business/issues/25)
+[#8](https://github.com/CMPUT301F24nachos/nachos-business/issues/8)
 
 ## Iteration 3 (Nov 2-Nov 8)
 
@@ -151,5 +171,11 @@ Issues: This took some time as it depended on many other parts of the code, so f
 
 
 Related issues: [#67](https://github.com/CMPUT301F24nachos/nachos-business/issues/67) [#2](https://github.com/CMPUT301F24nachos/nachos-business/issues/2) [#68](https://github.com/CMPUT301F24nachos/nachos-business/issues/68) [#26](https://github.com/CMPUT301F24nachos/nachos-business/issues/26) [#84](https://github.com/CMPUT301F24nachos/nachos-business/issues/84) [#20](https://github.com/CMPUT301F24nachos/nachos-business/issues/20) [#31](https://github.com/CMPUT301F24nachos/nachos-business/issues/31) [#52](https://github.com/CMPUT301F24nachos/nachos-business/issues/52) [#53](https://github.com/CMPUT301F24nachos/nachos-business/issues/53)
+
+****Raphael****
+
+Goal: Complete the UML diagram and apply JUnit and UI testing to the Admin browsing folder.
+
+Completed the UML diagram and was able to add JUnit testing to admin browse but could not get UI to work.
 
 ## Iteration 4 (Nov 9 - 15)
