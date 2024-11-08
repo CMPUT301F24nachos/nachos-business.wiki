@@ -73,7 +73,7 @@ Related Issues:
 
 ****Ryan****
 
-Goal: Finish Create Event.
+Goal: Finish Create Event, began working on edit events.
 
 Goals met.
 
@@ -154,9 +154,9 @@ Related Issues [#73](https://github.com/CMPUT301F24nachos/nachos-business/issues
 
 ****Ryan****
 
-Goal: Worked on Uploading and editing event, and UML.
+Goal: Worked on Uploading/editing events and viewing events made by a organizer. Also did UML, and fixed many merge conflicts and bugs during finalization.
 
-Goals met.
+Goals met, bugs squashed, merges unconflicted, branches repaired.
 
 Related [#85](https://github.com/CMPUT301F24nachos/nachos-business/issues/85)
 
