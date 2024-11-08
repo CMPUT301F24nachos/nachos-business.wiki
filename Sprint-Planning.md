@@ -42,7 +42,6 @@ Goal: Worked on update profile front end in order for backend to be implemented 
 
 Goal met.
 Related issues: [#4](https://github.com/CMPUT301F24nachos/nachos-business/issues/4)
-[#80
 
 ## Iteration 2 (Oct 26-Nov 1):
 ****Aaron****
