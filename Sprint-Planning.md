@@ -16,6 +16,12 @@ Completed: Started Work on Admin Navigability including the Browse Profile and B
 
 Goal not met. 
 
+****Umer****
+
+Goal: Worked on registration setup and profile creation with Tim. Especially worked on upload image. Set up identification by device.
+
+Goals not met; the functionality worked but the profile images were not yet being uploaded to a cloud-hosted file storage. Managed to successfully set up identification of user devices.
+
 
 ## Iteration 2 (Oct 26-Nov 1):
 ****Aaron****
@@ -36,6 +42,14 @@ Goal met.
 
 Related Items [#44](https://github.com/CMPUT301F24nachos/nachos-business/issues/44) , [#43](https://github.com/CMPUT301F24nachos/nachos-business/issues/43), [#40](https://github.com/CMPUT301F24nachos/nachos-business/issues/40), [#60](https://github.com/CMPUT301F24nachos/nachos-business/issues/60)
 
+****Umer****
+
+Goal: Setup image upload to firebase storage, show profile, update profile, remove images, deterministic profile images, get geolocation of user.
+
+Goals not met; image upload successfully done, profile successfully shown, geolocation code worked but had to be implemented elsewhere (overall completed in terms of standalone functionality), update profile not fully finished, remove images not fully implemented, and deterministic profile images not yet setup
+
+Related Issues:
+[#73](https://github.com/CMPUT301F24nachos/nachos-business/issues/73) [#30](https://github.com/CMPUT301F24nachos/nachos-business/issues/30) [#7](https://github.com/CMPUT301F24nachos/nachos-business/issues/7) [#6](https://github.com/CMPUT301F24nachos/nachos-business/issues/6) [#72](https://github.com/CMPUT301F24nachos/nachos-business/issues/72) [#5](https://github.com/orgs/CMPUT301F24nachos/projects/4/views/1?filterQuery=milestone%3A%22Halfway+Point%22&pane=issue&itemId=82330575&issue=CMPUT301F24nachos%7Cnachos-business%7C5) [#71](https://github.com/CMPUT301F24nachos/nachos-business/issues/71) [#4](https://github.com/CMPUT301F24nachos/nachos-business/issues/4) [#69](https://github.com/CMPUT301F24nachos/nachos-business/issues/69) [#70](https://github.com/CMPUT301F24nachos/nachos-business/issues/70)
 
 ## Iteration 3 (Nov 2-Nov 8)
 
@@ -79,5 +93,13 @@ Completed: Finished up all profile removal tasks this included opening the profi
 Goal  met. 
 
 Related Items [#36](https://github.com/CMPUT301F24nachos/nachos-business/issues/36) , [#45](https://github.com/CMPUT301F24nachos/nachos-business/issues/45), [#55](https://github.com/CMPUT301F24nachos/nachos-business/issues/55), [#58](https://github.com/CMPUT301F24nachos/nachos-business/issues/58), [#61](https://github.com/CMPUT301F24nachos/nachos-business/issues/61),[#62](https://github.com/CMPUT301F24nachos/nachos-business/issues/62),[#39](https://github.com/CMPUT301F24nachos/nachos-business/issues/39),[#37](https://github.com/CMPUT301F24nachos/nachos-business/issues/37). 
+
+****Umer****
+
+Goal: Finish profile image removal, setup deterministic profile image creation, finish update profile, setup event image upload and edit.
+
+Goals met except for event image upload and edit.
+
+Related Issues [#73](https://github.com/CMPUT301F24nachos/nachos-business/issues/73) [#7](https://github.com/CMPUT301F24nachos/nachos-business/issues/7) [#70](https://github.com/CMPUT301F24nachos/nachos-business/issues/70) [#69](https://github.com/CMPUT301F24nachos/nachos-business/issues/69) [#4](https://github.com/CMPUT301F24nachos/nachos-business/issues/4) [#21](https://github.com/CMPUT301F24nachos/nachos-business/issues/21) [#24](https://github.com/CMPUT301F24nachos/nachos-business/issues/24) [#22](https://github.com/CMPUT301F24nachos/nachos-business/issues/22)
 
 ## Iteration 4 (Nov 9 - 15)
