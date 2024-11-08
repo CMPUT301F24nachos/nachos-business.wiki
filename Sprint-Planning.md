@@ -30,6 +30,13 @@ Goals partially met.
 
 Related Issues: [#50](https://github.com/CMPUT301F24nachos/nachos-business/issues/50) [#17](https://github.com/CMPUT301F24nachos/nachos-business/issues/17) [#20](https://github.com/CMPUT301F24nachos/nachos-business/issues/20) [#26](https://github.com/CMPUT301F24nachos/nachos-business/issues/26) [#83](https://github.com/CMPUT301F24nachos/nachos-business/issues/83)
 
+****Tim****
+
+Goal: Created User class and setup firebase db. Connect user registration front end and back end. Setup device identification
+
+Related issues: [#65], [#3], [#69]
+
+
 ## Iteration 2 (Oct 26-Nov 1):
 ****Aaron****
 
@@ -65,6 +72,15 @@ Goal: Finish Create Event.
 Goals met.
 
 Related Issues: [#64](https://github.com/CMPUT301F24nachos/nachos-business/issues/64) [#26](https://github.com/CMPUT301F24nachos/nachos-business/issues/26) [#20](https://github.com/CMPUT301F24nachos/nachos-business/issues/20) [#83](https://github.com/CMPUT301F24nachos/nachos-business/issues/83)
+
+****Tim****
+
+Goal: Create event class and db manager class, implement waitlist backend
+
+Issues: Took some time to figure out how to setup events and what way we wanted to store them in the db
+
+
+Related issues: [#17], [#53], 
 
 ## Iteration 3 (Nov 2-Nov 8)
 
@@ -124,5 +140,16 @@ Goal: Worked on Uploading and editing event, and UML.
 Goals met.
 
 Related [#85](https://github.com/CMPUT301F24nachos/nachos-business/issues/85)
+
+****Tim****
+
+Goal: Finish event and waitlist backend classes. Create waitlist view frontend. Write unit tests for waitlist and events
+
+
+Issues: This took some time as it depended on many other parts of the code, so fitting them all together was time consuming.
+
+
+
+Related issues: [#67], [#2], [#68], [#26], [#84], [#20], [#31], [#52], [#53]
 
 ## Iteration 4 (Nov 9 - 15)
