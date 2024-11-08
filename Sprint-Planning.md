@@ -2,6 +2,10 @@
 Sprint Planning and Reviews: Maintain a record of what user stories are planned for each weekly sprint at its start, including who is to work on them.
 
 ## Iteration 1 (Oct 19-25):
+****Aaron****
+
+Goal: Create Dashboard view. Add facility creation, facility db controller. 
+
 - Generate and Edit facility profiles (Aaron)[#66](https://github.com/CMPUT301F24nachos/nachos-business/issues/66)
 
 ****Ruchali:****
@@ -14,6 +18,11 @@ Goal not met.
 
 
 ## Iteration 2 (Oct 26-Nov 1):
+****Aaron****
+
+Goal: Write unit tests for Facility related items. Add views for organizer.
+
+Issues: Trying to create testing with DB related items led to a lot of time trying to understand mocking a firestore db. Spent a lot of time working on this.
 - Create and Manage Facility Profile (Aaron)
 [#117](https://github.com/CMPUT301F24nachos/nachos-business/issues/117)
 
@@ -29,6 +38,13 @@ Related Items [#44](https://github.com/CMPUT301F24nachos/nachos-business/issues/
 
 
 ## Iteration 3 (Nov 2-Nov 8)
+
+****Aaron****
+
+Goal: Generate QR codes. Create Event Registration fragments. Implement camera scanning to navigate to Event Registration. Get Event Registration working for user's to sign up / leave events. 
+
+Issues: Getting geolocation took some time as it was an asynchronous call and took some time to debug this issue.
+
 - US 02.01.01 O - QR - Generate QR for Newly Created Events (Aaron)
 [#18](https://github.com/CMPUT301F24nachos/nachos-business/issues/18)
 - US 01.06.01 E - QR - Scan QR and View Event Details (Aaron)
