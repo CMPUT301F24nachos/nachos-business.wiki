@@ -4,7 +4,7 @@ Sprint Planning and Reviews: Maintain a record of what user stories are planned 
 ## Iteration 1 (Oct 19-25):
 - Generate and Edit facility profiles (Aaron)[#66](https://github.com/CMPUT301F24nachos/nachos-business/issues/66)
 
-**Ruchali: **
+****Ruchali:****
 
 Goal: Complete Browsing Ability for Admins (No Images Yet)
 
@@ -17,7 +17,8 @@ Goal not met.
 - Create and Manage Facility Profile (Aaron)
 [#117](https://github.com/CMPUT301F24nachos/nachos-business/issues/117)
 
-**Ruchali: **
+**Ruchali:**
+
 Goal: Complete Browsing Ability for Admins (With Profile Images)
 
 Completed: Finished up Admins ability to browse all events and all profiles, as well as profile images. 
@@ -53,7 +54,8 @@ Related Items [#44](https://github.com/CMPUT301F24nachos/nachos-business/issues/
 - US 01.08.01 E - Geolocation Warning (Aaron)
 [#116](https://github.com/CMPUT301F24nachos/nachos-business/issues/116)
 
-**Ruchali: **
+**Ruchali:**
+
 Goal: Give Admin the ability to remove profile images, profiles, events, facilities, QR Codes
 
 Completed: Finished up all profile removal tasks this included opening the profile in a new view. Able to open event in a new view.
