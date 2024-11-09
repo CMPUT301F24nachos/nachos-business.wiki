@@ -178,3 +178,7 @@ Goal: Complete the UML diagram and apply JUnit and UI testing to the Admin brows
 Completed the UML diagram and was able to add JUnit testing to admin browse but could not get UI to work.
 
 ## Iteration 4 (Nov 9 - 15)
+
+****Aaron****
+
+Goal: Clean up some classes, update geolocation call, 
