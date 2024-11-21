@@ -177,8 +177,8 @@ Goal: Complete the UML diagram and apply JUnit and UI testing to the Admin brows
 
 Completed the UML diagram and was able to add JUnit testing to admin browse but could not get UI to work.
 
-## Iteration 4 (Nov 9 - 15)
+## Iteration 4/5 (Nov 9 - 21) (Reading Week Included)
 
 ****Aaron****
 
-Goal: Clean up some classes. Update geolocation call when joining an event. Created the Dashboard List of Events the device's user are in. Added functionality to move from wait list -> invite list, invite list -> accepted list, invite list -> canceled list. Added UI for views on moving between lists. Fix bugs with event constructors. 
+Goal: Clean up some duplicated classes. Update geolocation call when joining an event. Created the Dashboard List of Events the device's user are in. Added functionality to move from wait list -> invite list, invite list -> accepted list, invite list -> canceled list. Added UI for views on moving between lists. Fix bugs with event constructors. 
