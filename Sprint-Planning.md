@@ -181,4 +181,4 @@ Completed the UML diagram and was able to add JUnit testing to admin browse but 
 
 ****Aaron****
 
-Goal: Clean up some classes, update geolocation call, 
+Goal: Clean up some classes. Update geolocation call when joining an event. Created the Dashboard List of Events the device's user are in. Added functionality to move from wait list -> invite list, invite list -> accepted list, invite list -> canceled list. Added UI for views on moving between lists. Fix bugs with event constructors. 
