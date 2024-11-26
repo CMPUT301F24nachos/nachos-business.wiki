@@ -187,5 +187,9 @@ Completed: All goal activities.
 
 ## Iteration 5 (Nov 22 - 28) 
 
+****Aaron****
+
+Goal: address the halfway comments: added documentation to missing classes, updated ui background for screen to match systems standard. Give users second chance to be drawn. Add functionality to randomly draw a new user from the wait list and move to the invite list if a user cancels the invite.
+
 ## Iteration 5 (Nov 28 - Dec 2) 
 
