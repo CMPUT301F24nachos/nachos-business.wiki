@@ -185,11 +185,24 @@ Goal: Clean up some duplicated classes. Update geolocation call when joining an 
 
 Completed: All goal activities.
 
+**Ruchali**
+Goal: Review admin features that were added last minute to make sure they function as required and are user friendly. Add functionality for Admin to browse event images - [#38](https://github.com/CMPUT301F24nachos/nachos-business/issues/38), [#56](https://github.com/CMPUT301F24nachos/nachos-business/issues/56)
+
+Outcome: Found some button visibility issues through admin deletes that need to be updated, issue with QR image showing up and a concern with facility removal, able to implement the visibility fixes (locally). Was unable to complete event image features as the feature was blocked by issues with uploading the images in the first place. 
+
 ## Iteration 5 (Nov 22 - 28) 
 
 ****Aaron****
 
-Goal: address the halfway comments: added documentation to missing classes, updated ui background for screen to match systems standard. Give users second chance to be drawn. Add functionality to randomly draw a new user from the wait list and move to the invite list if a user cancels the invite.
+Goal: address the halfway comments: added documentation to missing classes, updated UI background for screen to match systems standard. Give users second chance to be drawn. Add functionality to randomly draw a new user from the wait list and move to the invite list if a user cancels the invite.
 
-## Iteration 5 (Nov 28 - Dec 2) 
+**Ruchali**
+Goal: Add in local admin visibility features to main, and implement cascade deletes for when a facility is deleted. Add in Admin image browsing if no longer blocked. 
+
+Outcome: Found some button visibility issues through admin deletes that need to be updated, issue with QR image showing up and a concern with facility removal, able to implement the visibility fixes. [#158](https://github.com/CMPUT301F24nachos/nachos-business/pull/158). Added cascade deletes, found bug related to facilities which put PR on hold for a good portion of the iteration.
+
+Iteration 5 Backlog items complete - Iteration Goal Met. 
+
+
+## Iteration 6 (Nov 28 - Dec 2) 
 
