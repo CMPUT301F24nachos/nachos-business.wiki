@@ -194,7 +194,7 @@ Outcome: Found some button visibility issues through admin deletes that need to 
 
 ****Aaron****
 
-Goal: address the halfway comments: added documentation to missing classes, updated UI background for screen to match systems standard. Give users second chance to be drawn. Add functionality to randomly draw a new user from the wait list and move to the invite list if a user cancels the invite.
+Goal: address the halfway comments: added documentation to missing classes, updated UI background for screen to match systems standard. Give users second chance to be drawn. Add functionality to randomly draw a new user from the wait list and move to the invite list if a user cancels the invite. Bug fixes for event creation on facility update. Found that we had the event creation directly in the facility callback so whenever a facility was updated, it would trigger duplicate event creation. Took way to long to figure that out. 
 
 **Ruchali**
 Goal: Add in local admin visibility features to main, and implement cascade deletes for when a facility is deleted. Add in Admin image browsing if no longer blocked. 
