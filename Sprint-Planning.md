@@ -205,4 +205,6 @@ Iteration 5 Backlog items complete - Iteration Goal Met.
 
 
 ## Iteration 6 (Nov 28 - Dec 2) 
+****Aaron****
 
+Goal: bug fixes, UML diagram, merge conflicts.
