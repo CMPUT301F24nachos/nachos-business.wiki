@@ -252,6 +252,7 @@ Completed: All goals
 
 Related Issues: [#51](https://github.com/CMPUT301F24nachos/nachos-business/issues/51), [#27](https://github.com/CMPUT301F24nachos/nachos-business/issues/27), [#54](https://github.com/CMPUT301F24nachos/nachos-business/issues/54), 
 [#33](https://github.com/CMPUT301F24nachos/nachos-business/issues/33)
+
 ****Ryan****
 
 Goal: Completed value checks and moved onto trying to get push notifications to work through Firebase messaging. Attempted multiple implementations but was unable to properly send notifications.
