@@ -186,6 +186,7 @@ Goal: Clean up some duplicated classes. Update geolocation call when joining an 
 Completed: All goal activities.
 
 **Ruchali**
+
 Goal: Review admin features that were added last minute to make sure they function as required and are user friendly. Add functionality for Admin to browse event images - [#38](https://github.com/CMPUT301F24nachos/nachos-business/issues/38), [#56](https://github.com/CMPUT301F24nachos/nachos-business/issues/56)
 
 Outcome: Found some button visibility issues through admin deletes that need to be updated, issue with QR image showing up and a concern with facility removal, able to implement the visibility fixes (locally). Was unable to complete event image features as the feature was blocked by issues with uploading the images in the first place. 
@@ -197,9 +198,10 @@ Outcome: Found some button visibility issues through admin deletes that need to 
 Goal: address the halfway comments: added documentation to missing classes, updated UI background for screen to match systems standard. Give users second chance to be drawn. Add functionality to randomly draw a new user from the wait list and move to the invite list if a user cancels the invite. Bug fixes for event creation on facility update. Found that we had the event creation directly in the facility callback so whenever a facility was updated, it would trigger duplicate event creation. Took way to long to figure that out. 
 
 **Ruchali**
+
 Goal: Add in local admin visibility features to main, and implement cascade deletes for when a facility is deleted. Add in Admin image browsing if no longer blocked. 
 
-Outcome: Found some button visibility issues through admin deletes that need to be updated, issue with QR image showing up and a concern with facility removal, able to implement the visibility fixes. [#158](https://github.com/CMPUT301F24nachos/nachos-business/pull/158). Added cascade deletes, found bug related to facilities which put PR on hold for a good portion of the iteration.
+Outcome: Found some button visibility issues through admin deletes that need to be updated, issue with QR image showing up and a concern with facility removal- although cascade implemented, able to implement the visibility fixes. [#158](https://github.com/CMPUT301F24nachos/nachos-business/pull/158). Added cascade deletes, found bug related to facilities which put PR on hold for a good portion of the iteration. Started with admin event image views.
 
 Iteration 5 Backlog items complete - Iteration Goal Met. 
 
@@ -208,3 +210,12 @@ Iteration 5 Backlog items complete - Iteration Goal Met.
 ****Aaron****
 
 Goal: bug fixes, UML diagram, merge conflicts.
+
+
+**Ruchali**
+
+Goal: Complete all admin features, [#38](https://github.com/CMPUT301F24nachos/nachos-business/issues/38), [#56](https://github.com/CMPUT301F24nachos/nachos-business/issues/56). Allow organizers and Admin to view event images. Get auto-gen images to show up in browse profile, fix delete button logic, add app check for admin or not. [#176](https://github.com/CMPUT301F24nachos/nachos-business/pull/176) & [#174](https://github.com/CMPUT301F24nachos/nachos-business/pull/174). Test cases for admin functionality. 
+
+Goals Met: 
+
+
