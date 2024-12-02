@@ -191,6 +191,11 @@ Goal: Review admin features that were added last minute to make sure they functi
 
 Outcome: Found some button visibility issues through admin deletes that need to be updated, issue with QR image showing up and a concern with facility removal, able to implement the visibility fixes (locally). Was unable to complete event image features as the feature was blocked by issues with uploading the images in the first place. 
 
+****Umer****
+Goal: Improve code for the profile updating, profile creation, profile image upload/deletion/updating, and planning next steps for the rest of the project.
+
+Completed: All goals.
+
 ## Iteration 5 (Nov 22 - 28) 
 
 ****Aaron****
@@ -205,6 +210,9 @@ Outcome: Found some button visibility issues through admin deletes that need to 
 
 Iteration 5 Backlog items complete - Iteration Goal Met. 
 
+****Umer****
+Goals: Working on event poster uploading, improving some event creation functionality and backend logic, and creating event poster updating. Also tested other functionality in conjunction extensively and had to improve some of the event ID setup. Worked on database functions related to all images and improved them greatly. Issues: [#22](https://github.com/CMPUT301F24nachos/nachos-business/issues/22) [#85] (https://github.com/CMPUT301F24nachos/nachos-business/issues/85) [#24](https://github.com/CMPUT301F24nachos/nachos-business/issues/24) [#21](https://github.com/CMPUT301F24nachos/nachos-business/issues/21)
+Completed: All goals.
 
 ## Iteration 6 (Nov 28 - Dec 2) 
 ****Aaron****
@@ -218,4 +226,8 @@ Goal: Complete all admin features, [#38](https://github.com/CMPUT301F24nachos/na
 
 Goals Met: 
 
+****Umer****
+Goals: Major merge conflicts causes issues in some of the image/poster upload/update code I had created before due to other features being implemented. Had to work on fixing them. Test event image upload and event creation due to changes in some of the code as part of new features added by other team members. Implement map that shows locations of users part of waitlist for events with geographical location checking enabled. Implementing UI testing for map and create/edit event posters.
+
+Completed: All of them except for the UI testing.
 
