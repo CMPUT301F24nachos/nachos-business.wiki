@@ -196,6 +196,13 @@ Goal: Improve code for the profile updating, profile creation, profile image upl
 
 Completed: All goals.
 
+****Raphael****
+
+Goal: Work on implementing the push notifications across all the user stories and run tests to ensure they run properly. I focused on getting FirebaseMessaging to work alongside a test event to get invited to it.
+Was able to figure out some push notifications with the test button and the firebase test features to send on my phone while the app is closed. But I could not figure out how to implement it properly with the legacy changes in firebase.
+
+Related issues: [#121](https://github.com/CMPUT301F24nachos/nachos-business/issues/121), [#74](https://github.com/CMPUT301F24nachos/nachos-business/issues/74), [#34](https://github.com/CMPUT301F24nachos/nachos-business/issues/34), [#29](https://github.com/CMPUT301F24nachos/nachos-business/issues/29), [#11](https://github.com/CMPUT301F24nachos/nachos-business/issues/11), [#75](https://github.com/CMPUT301F24nachos/nachos-business/issues/75), [#35](https://github.com/CMPUT301F24nachos/nachos-business/issues/35), [#8](https://github.com/CMPUT301F24nachos/nachos-business/issues/8), [#9](https://github.com/CMPUT301F24nachos/nachos-business/issues/9), [#25](https://github.com/CMPUT301F24nachos/nachos-business/issues/25), [#78](https://github.com/CMPUT301F24nachos/nachos-business/issues/78), [#79](https://github.com/CMPUT301F24nachos/nachos-business/issues/79), [#12](https://github.com/CMPUT301F24nachos/nachos-business/issues/12)
+
 ## Iteration 5 (Nov 22 - 28) 
 
 ****Aaron****
@@ -214,6 +221,12 @@ Iteration 5 Backlog items complete - Iteration Goal Met.
 Goals: Working on event poster uploading, improving some event creation functionality and backend logic, and creating event poster updating. Also tested other functionality in conjunction extensively and had to improve some of the event ID setup. Worked on database functions related to all images and improved them greatly. Issues: [#22](https://github.com/CMPUT301F24nachos/nachos-business/issues/22) [#85] (https://github.com/CMPUT301F24nachos/nachos-business/issues/85) [#24](https://github.com/CMPUT301F24nachos/nachos-business/issues/24) [#21](https://github.com/CMPUT301F24nachos/nachos-business/issues/21)
 Completed: All goals.
 
+****Raphael****
+
+Goal: Continue to work on the push notifications, and focus on figuring out how to connect the FCM token to the events such that I could use the tokens made by each android phone and pass it to the FirebaseMessagingService to do a push notification.
+I could not figure out the logic behind it and also found out that I did not have to work on push notifications as OS notifications were acceptable for notifications. I shifted my focus to applying OS notifications and began creating skeleton code across the waitlist to help prepare for the notification implementation.
+
+Related issues: [#121](https://github.com/CMPUT301F24nachos/nachos-business/issues/121), [#74](https://github.com/CMPUT301F24nachos/nachos-business/issues/74), [#34](https://github.com/CMPUT301F24nachos/nachos-business/issues/34), [#29](https://github.com/CMPUT301F24nachos/nachos-business/issues/29), [#11](https://github.com/CMPUT301F24nachos/nachos-business/issues/11), [#75](https://github.com/CMPUT301F24nachos/nachos-business/issues/75), [#35](https://github.com/CMPUT301F24nachos/nachos-business/issues/35), [#8](https://github.com/CMPUT301F24nachos/nachos-business/issues/8), [#9](https://github.com/CMPUT301F24nachos/nachos-business/issues/9), [#25](https://github.com/CMPUT301F24nachos/nachos-business/issues/25), [#78](https://github.com/CMPUT301F24nachos/nachos-business/issues/78), [#79](https://github.com/CMPUT301F24nachos/nachos-business/issues/79), [#12](https://github.com/CMPUT301F24nachos/nachos-business/issues/12)
 ## Iteration 6 (Nov 28 - Dec 2) 
 ****Aaron****
 
@@ -230,4 +243,11 @@ Goals Met:
 Goals: Major merge conflicts causes issues in some of the image/poster upload/update code I had created before due to other features being implemented. Had to work on fixing them. Test event image upload and event creation due to changes in some of the code as part of new features added by other team members. Implement map that shows locations of users part of waitlist for events with geographical location checking enabled. Implementing UI testing for map and create/edit event posters.
 
 Completed: All of them except for the UI testing.
+
+****Raphael****
+
+Goal: Complete the notification implementation and run tests on two devices with all cases (waitlist, invited, cancelled, etc.) and also implement a better way of toggling notifications to turn off or on. Also work on edge cases for the toggling notification and ensure all cases/errors are accounted for.
+Ryan and I were able to completely implement and test fully functioning OS notifications that can be received based on the status of the entrant on the waitlist. The toggle notification was fully working and this was also tested as well. The possible errors that could occur when toggling notifications was accounted for such as: Spamming the toggle button back and forth, or toggling the notification but then backing out/closing the app. The toggle button stays in the status last left in rather than moving on its own.
+
+Related issues: [#121](https://github.com/CMPUT301F24nachos/nachos-business/issues/121), [#74](https://github.com/CMPUT301F24nachos/nachos-business/issues/74), [#34](https://github.com/CMPUT301F24nachos/nachos-business/issues/34), [#29](https://github.com/CMPUT301F24nachos/nachos-business/issues/29), [#11](https://github.com/CMPUT301F24nachos/nachos-business/issues/11), [#75](https://github.com/CMPUT301F24nachos/nachos-business/issues/75), [#35](https://github.com/CMPUT301F24nachos/nachos-business/issues/35), [#8](https://github.com/CMPUT301F24nachos/nachos-business/issues/8), [#9](https://github.com/CMPUT301F24nachos/nachos-business/issues/9), [#25](https://github.com/CMPUT301F24nachos/nachos-business/issues/25), [#78](https://github.com/CMPUT301F24nachos/nachos-business/issues/78), [#79](https://github.com/CMPUT301F24nachos/nachos-business/issues/79), [#12](https://github.com/CMPUT301F24nachos/nachos-business/issues/12)
 
