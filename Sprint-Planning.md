@@ -271,7 +271,7 @@ Goal: bug fixes, UML diagram, merge conflicts.
 
 Goal: Complete all admin features, [#38](https://github.com/CMPUT301F24nachos/nachos-business/issues/38), [#56](https://github.com/CMPUT301F24nachos/nachos-business/issues/56). Allow organizers and Admin to view event images. Get auto-gen images to show up in browse profile, fix delete button logic, add app check for admin or not. [#176](https://github.com/CMPUT301F24nachos/nachos-business/pull/176) & [#174](https://github.com/CMPUT301F24nachos/nachos-business/pull/174). Test cases for admin functionality. 
 
-Goals Met: 
+Goals Met:  Completed all Admin features and improvements, as well as added test cases. Goals Met.
 
 ****Umer****
 Goals: Major merge conflicts causes issues in some of the image/poster upload/update code I had created before due to other features being implemented. Had to work on fixing them. Test event image upload and event creation due to changes in some of the code as part of new features added by other team members. Implement map that shows locations of users part of waitlist for events with geographical location checking enabled. Implementing UI testing for map and create/edit event posters.
