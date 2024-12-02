@@ -252,6 +252,14 @@ Completed: All goals
 
 Related Issues: [#51](https://github.com/CMPUT301F24nachos/nachos-business/issues/51), [#27](https://github.com/CMPUT301F24nachos/nachos-business/issues/27), [#54](https://github.com/CMPUT301F24nachos/nachos-business/issues/54), 
 [#33](https://github.com/CMPUT301F24nachos/nachos-business/issues/33)
+****Ryan****
+
+Goal: Completed value checks and moved onto trying to get push notifications to work through Firebase messaging. Attempted multiple implementations but was unable to properly send notifications.
+
+Completed: Edit and create event value checks.
+
+Related issues: [#121](https://github.com/CMPUT301F24nachos/nachos-business/issues/121), [#74](https://github.com/CMPUT301F24nachos/nachos-business/issues/74), [#34](https://github.com/CMPUT301F24nachos/nachos-business/issues/34), [#29](https://github.com/CMPUT301F24nachos/nachos-business/issues/29), [#11](https://github.com/CMPUT301F24nachos/nachos-business/issues/11), [#75](https://github.com/CMPUT301F24nachos/nachos-business/issues/75), [#35](https://github.com/CMPUT301F24nachos/nachos-business/issues/35), [#8](https://github.com/CMPUT301F24nachos/nachos-business/issues/8), [#9](https://github.com/CMPUT301F24nachos/nachos-business/issues/9), [#25](https://github.com/CMPUT301F24nachos/nachos-business/issues/25), [#78](https://github.com/CMPUT301F24nachos/nachos-business/issues/78), [#79](https://github.com/CMPUT301F24nachos/nachos-business/issues/79), [#12](https://github.com/CMPUT301F24nachos/nachos-business/issues/12), [64](https://github.com/CMPUT301F24nachos/nachos-business/issues/64), [85](https://github.com/CMPUT301F24nachos/nachos-business/issues/85), [83](https://github.com/CMPUT301F24nachos/nachos-business/issues/83)
+
 ## Iteration 6 (Nov 28 - Dec 2) 
 ****Aaron****
 
@@ -283,3 +291,11 @@ Goal: Add unit tests and ui tests for users and events.
 
 
 Completed: All goals
+
+****Ryan****
+
+Goal: Implement notification logic by sending them to a list under the user in firebase and parsing through that list whenever the user clicks "Event Updates" on the dashboard. Also added additional class to UML.
+
+Completed: All goals
+
+Related issues: [#121](https://github.com/CMPUT301F24nachos/nachos-business/issues/121), [#74](https://github.com/CMPUT301F24nachos/nachos-business/issues/74), [#34](https://github.com/CMPUT301F24nachos/nachos-business/issues/34), [#29](https://github.com/CMPUT301F24nachos/nachos-business/issues/29), [#11](https://github.com/CMPUT301F24nachos/nachos-business/issues/11), [#75](https://github.com/CMPUT301F24nachos/nachos-business/issues/75), [#35](https://github.com/CMPUT301F24nachos/nachos-business/issues/35), [#8](https://github.com/CMPUT301F24nachos/nachos-business/issues/8), [#9](https://github.com/CMPUT301F24nachos/nachos-business/issues/9), [#25](https://github.com/CMPUT301F24nachos/nachos-business/issues/25), [#78](https://github.com/CMPUT301F24nachos/nachos-business/issues/78), [#79](https://github.com/CMPUT301F24nachos/nachos-business/issues/79), [#12](https://github.com/CMPUT301F24nachos/nachos-business/issues/12)
