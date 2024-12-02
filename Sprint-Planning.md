@@ -203,6 +203,14 @@ Was able to figure out some push notifications with the test button and the fire
 
 Related issues: [#121](https://github.com/CMPUT301F24nachos/nachos-business/issues/121), [#74](https://github.com/CMPUT301F24nachos/nachos-business/issues/74), [#34](https://github.com/CMPUT301F24nachos/nachos-business/issues/34), [#29](https://github.com/CMPUT301F24nachos/nachos-business/issues/29), [#11](https://github.com/CMPUT301F24nachos/nachos-business/issues/11), [#75](https://github.com/CMPUT301F24nachos/nachos-business/issues/75), [#35](https://github.com/CMPUT301F24nachos/nachos-business/issues/35), [#8](https://github.com/CMPUT301F24nachos/nachos-business/issues/8), [#9](https://github.com/CMPUT301F24nachos/nachos-business/issues/9), [#25](https://github.com/CMPUT301F24nachos/nachos-business/issues/25), [#78](https://github.com/CMPUT301F24nachos/nachos-business/issues/78), [#79](https://github.com/CMPUT301F24nachos/nachos-business/issues/79), [#12](https://github.com/CMPUT301F24nachos/nachos-business/issues/12)
 
+****Tim****
+
+Goal: Fix issues with the waitlist queries and retrieval from db. Add sorting functionality. Improve UI for lists
+
+Completed: All goals
+
+Related issues: [#82](https://github.com/CMPUT301F24nachos/nachos-business/issues/82), [#52](https://github.com/CMPUT301F24nachos/nachos-business/issues/52), [#31](https://github.com/CMPUT301F24nachos/nachos-business/issues/31), [#53](https://github.com/CMPUT301F24nachos/nachos-business/issues/53), [#19](https://github.com/CMPUT301F24nachos/nachos-business/issues/19), [#32](https://github.com/CMPUT301F24nachos/nachos-business/issues/32)
+
 ## Iteration 5 (Nov 22 - 28) 
 
 ****Aaron****
@@ -227,6 +235,15 @@ Goal: Continue to work on the push notifications, and focus on figuring out how 
 I could not figure out the logic behind it and also found out that I did not have to work on push notifications as OS notifications were acceptable for notifications. I shifted my focus to applying OS notifications and began creating skeleton code across the waitlist to help prepare for the notification implementation.
 
 Related issues: [#121](https://github.com/CMPUT301F24nachos/nachos-business/issues/121), [#74](https://github.com/CMPUT301F24nachos/nachos-business/issues/74), [#34](https://github.com/CMPUT301F24nachos/nachos-business/issues/34), [#29](https://github.com/CMPUT301F24nachos/nachos-business/issues/29), [#11](https://github.com/CMPUT301F24nachos/nachos-business/issues/11), [#75](https://github.com/CMPUT301F24nachos/nachos-business/issues/75), [#35](https://github.com/CMPUT301F24nachos/nachos-business/issues/35), [#8](https://github.com/CMPUT301F24nachos/nachos-business/issues/8), [#9](https://github.com/CMPUT301F24nachos/nachos-business/issues/9), [#25](https://github.com/CMPUT301F24nachos/nachos-business/issues/25), [#78](https://github.com/CMPUT301F24nachos/nachos-business/issues/78), [#79](https://github.com/CMPUT301F24nachos/nachos-business/issues/79), [#12](https://github.com/CMPUT301F24nachos/nachos-business/issues/12)
+
+****Tim****
+
+Goal: Improve functionality for sampling entrants, update javadocs, write up some unit tests and update the ui mockups
+
+Completed: All goals
+
+Related Issues: [#51](https://github.com/CMPUT301F24nachos/nachos-business/issues/51), [#27](https://github.com/CMPUT301F24nachos/nachos-business/issues/27), [#54](https://github.com/CMPUT301F24nachos/nachos-business/issues/54), 
+[#33](https://github.com/CMPUT301F24nachos/nachos-business/issues/33)
 ## Iteration 6 (Nov 28 - Dec 2) 
 ****Aaron****
 
@@ -251,3 +268,10 @@ Ryan and I were able to completely implement and test fully functioning OS notif
 
 Related issues: [#121](https://github.com/CMPUT301F24nachos/nachos-business/issues/121), [#74](https://github.com/CMPUT301F24nachos/nachos-business/issues/74), [#34](https://github.com/CMPUT301F24nachos/nachos-business/issues/34), [#29](https://github.com/CMPUT301F24nachos/nachos-business/issues/29), [#11](https://github.com/CMPUT301F24nachos/nachos-business/issues/11), [#75](https://github.com/CMPUT301F24nachos/nachos-business/issues/75), [#35](https://github.com/CMPUT301F24nachos/nachos-business/issues/35), [#8](https://github.com/CMPUT301F24nachos/nachos-business/issues/8), [#9](https://github.com/CMPUT301F24nachos/nachos-business/issues/9), [#25](https://github.com/CMPUT301F24nachos/nachos-business/issues/25), [#78](https://github.com/CMPUT301F24nachos/nachos-business/issues/78), [#79](https://github.com/CMPUT301F24nachos/nachos-business/issues/79), [#12](https://github.com/CMPUT301F24nachos/nachos-business/issues/12)
 
+
+****Tim****
+
+Goal: Add unit tests and ui tests for users and events.
+
+
+Completed: All goals
