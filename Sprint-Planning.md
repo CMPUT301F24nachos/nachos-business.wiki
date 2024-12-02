@@ -211,6 +211,14 @@ Completed: All goals
 
 Related issues: [#82](https://github.com/CMPUT301F24nachos/nachos-business/issues/82), [#52](https://github.com/CMPUT301F24nachos/nachos-business/issues/52), [#31](https://github.com/CMPUT301F24nachos/nachos-business/issues/31), [#53](https://github.com/CMPUT301F24nachos/nachos-business/issues/53), [#19](https://github.com/CMPUT301F24nachos/nachos-business/issues/19), [#32](https://github.com/CMPUT301F24nachos/nachos-business/issues/32)
 
+****Ryan****
+
+Goal: Fix constraint issues within the XML, and created more value checks for user input when editing or creating an event.
+
+Completed: Constraints and partially completed value check
+
+Related issues [64](https://github.com/CMPUT301F24nachos/nachos-business/issues/64), [85](https://github.com/CMPUT301F24nachos/nachos-business/issues/85), [83](https://github.com/CMPUT301F24nachos/nachos-business/issues/83)
+
 ## Iteration 5 (Nov 22 - 28) 
 
 ****Aaron****
